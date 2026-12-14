@@ -73,6 +73,7 @@ body {
 /* ############ home page ############ */
 #menu-icon {
     font-size: 3.6rem;
+    display: none;
 }
 
 section {
@@ -305,13 +306,76 @@ span {
     animation: words 20s infinite;
 }
 
-.about-animation span::after {
+.about-animation .text-animation span::after {
     content: '';
-    background-color: var(--bg-color);
+    background-color: var(--second-bg-color);
     position: absolute;
     width: calc(100% + 8px);
     height: 100%;
     border-left: 2px solid #333;
     right: -8px;
     animation: cursor 0.6s infinite, typing 20s steps(14) infinite;
+}
+
+/* ############ Service ############ */
+
+.services h2 {
+    margin-bottom: 5rem;
+}
+
+.service-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.service-container .services-box {
+    flex: 1 1 30rem;
+    background: var(--second-bg-color);
+    padding: 3rem 2rem 4rem;
+    border-radius: 2rem;
+    text-align: center;
+    border: 0.2rem solid var(--bg-color);
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.service-container .services-box:hover {
+    border-color: var(--main-color);
+    transform: scale(1.02);
+    background-color: white;
+    color: black;
+}
+
+.services-box i {
+    font-size: 7rem;
+    color: var(--main-color);
+}
+
+.services-box h3 {
+    font-size: 2.6rem;
+}
+
+.services-box p {
+    font-size: 1.6rem;
+    margin: 1rem 0 3rem;
+}
+
+/* ############ Scrollbar ############ */
+
+::-webkit-scrollbar {
+    width: 15px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--main-color);
+
+}
+
+::-webkit-scrollbar-track {
+    background-color: #1d1d1d;
+    width: 50px;
+
 }
